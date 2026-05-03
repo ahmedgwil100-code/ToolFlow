@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToolFlow — Free Online PDF, Image &amp; Text Tools</title>
+  <meta name="description" content="ToolFlow is a free all-in-one online tools platform. Convert, compress, merge PDFs. Resize images. Clean text. No signup required.">
+  <meta name="keywords" content="PDF tools, image tools, text tools, online converter, free tools">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#/" class="navbar-logo">⚡ ToolFlow</a>
+      <ul class="navbar-links" id="navLinks">
+        <li><a href="#/" data-nav="home">Home</a></li>
+        <li><a href="#/tools" data-nav="tools">Tools</a></li>
+        <li><a href="#/about" data-nav="about">About</a></li>
+        <li><a href="#/contact" data-nav="contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Main App -->
+  <div id="app"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>⚡ ToolFlow</h4>
+        <p style="font-size:0.85rem;line-height:1.6">Free online tools for PDFs, images, and text. No signup. No limits. Just results.</p>
+      </div>
+      <div class="footer-col">
+        <h4>PDF Tools</h4>
+        <a href="#/tool/pdf-to-word">PDF to Word</a>
+        <a href="#/tool/compress-pdf">Compress PDF</a>
+        <a href="#/tool/merge-pdf">Merge PDF</a>
+        <a href="#/tool/split-pdf">Split PDF</a>
+      </div>
+      <div class="footer-col">
+        <h4>Image Tools</h4>
+        <a href="#/tool/image-compressor">Image Compressor</a>
+        <a href="#/tool/resize-image">Resize Image</a>
+        <a href="#/tool/png-to-jpg">PNG to JPG</a>
+        <a href="#/tool/image-to-base64">Image to Base64</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#/about">About Us</a>
+        <a href="#/contact">Contact</a>
+        <a href="#/privacy">Privacy Policy</a>
+        <a href="#/terms">Terms of Service</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ToolFlow. All rights reserved. Built with ❤️ for productivity.</p>
+    </div>
+  </footer>
+
+  <!-- CDN Libraries -->
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+
+  <!-- App Scripts -->
+  <script src="tools.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
